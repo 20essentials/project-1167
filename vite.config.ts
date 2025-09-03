@@ -7,7 +7,7 @@ export default defineConfig({
   //Localhost
   // base: './',
 
-  // base: '/project-1137/',
+  base: '/project-1167/',
 
   plugins: [react()],
   resolve: {

@@ -1,4 +1,4 @@
-[![Foto Preview](preview/project-1167.avif)](https://project-1167-production.up.railway.app/)
+[![Foto Preview](preview/project-1167.avif)](https://20essentials.github.io/project-1167)
 
 <div align="center" style="display: flex; justify-content: center;">
   <a  href="https://github.com/20essentials/project-1166" target="_blank">&#8592;</a>
